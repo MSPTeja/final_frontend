@@ -1,0 +1,114 @@
+<!-- <div class="login-page">
+
+  <div class="brand">HRMS</div>
+
+  <div class="left-panel">
+    <div class="overlay-content">
+      <h1>Human Resource Management System</h1>
+      <p>Manage employees, attendance, payroll, and leave requests in one place.</p>
+    </div>
+  </div>
+
+  <div class="right-panel">
+    <div class="login-card">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Please login to continue</p>
+
+      <form (ngSubmit)="onLogin()">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            id="email"
+            type="email"
+            name="email"
+            [(ngModel)]="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            name="password"
+            [(ngModel)]="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+    </div>
+  </div>
+
+</div> -->
+
+<div class="login-page">
+
+  <!-- Top Left -->
+  <div class="brand">HRMS</div>
+
+  <!-- Left Side -->
+  <div class="left-panel">
+    <div class="overlay-content">
+      <h1>Welcome to HRMS</h1>
+      <p>
+        Manage employees, leaves, and approvals efficiently with a centralized system.
+      </p>
+    </div>
+  </div>
+
+  <!-- Right Side -->
+  <div class="right-panel">
+    <div class="login-card">
+
+      <!-- Toggle -->
+      <div class="toggle-container">
+        <button
+          [class.active]="selectedLoginType === 'EMPLOYEE'"
+          (click)="selectLogin('EMPLOYEE')">
+          Employee
+        </button>
+
+        <button
+          [class.active]="selectedLoginType === 'ADMIN'"
+          (click)="selectLogin('ADMIN')">
+          Admin
+        </button>
+      </div>
+
+      <h2>
+        {{ selectedLoginType === 'ADMIN' ? 'Admin Login' : 'Employee Login' }}
+      </h2>
+
+      <p class="subtitle">
+        {{
+          selectedLoginType === 'ADMIN'
+            ? 'Manage approvals and users'
+            : 'Apply and track your leaves'
+        }}
+      </p>
+
+      <form (ngSubmit)="onLogin()">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" [(ngModel)]="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" [(ngModel)]="password" name="password" required />
+        </div>
+
+        <button type="submit">Login</button>
+      </form>
+
+    </div>
+  </div>
+
+</div>

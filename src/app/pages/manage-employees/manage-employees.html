@@ -1,0 +1,23 @@
+<div class="page">
+  <h2>Manage Employees</h2>
+
+  <table class="leave-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let employee of employees">
+        <td>{{ employee.id }}</td>
+        <td>{{ employee.username }}</td>
+        <td>{{ employee.email }}</td>
+        <td>{{ employee.role }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

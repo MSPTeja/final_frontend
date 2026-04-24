@@ -1,0 +1,43 @@
+<!-- <div style="padding: 24px; color: black;">
+  <h1>Admin Dashboard</h1>
+
+  <div class="cards" style="display:grid;grid-template-columns:repeat(2,minmax(180px,1fr));gap:16px;margin-top:20px;">
+    <div class="card">Employees: {{ summary.totalEmployees }}</div>
+    <div class="card">Admins: {{ summary.totalAdmins }}</div>
+    <div class="card">Pending Leaves: {{ summary.pendingLeaves }}</div>
+    <div class="card">Approved Leaves: {{ summary.approvedLeaves }}</div>
+    <div class="card">Rejected Leaves: {{ summary.rejectedLeaves }}</div>
+  </div>
+
+  <p style="margin-top:20px;"><a routerLink="/admin/manage-leaves">Go to Manage Leaves</a></p>
+</div> -->
+<div class="admin-dashboard">
+  <h2>Admin Dashboard</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Total Leaves</h3>
+      <p>{{ totalLeaves }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Pending Leaves</h3>
+      <p>{{ pendingLeaves }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Approved Leaves</h3>
+      <p>{{ approvedLeaves }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Rejected Leaves</h3>
+      <p>{{ rejectedLeaves }}</p>
+    </div>
+  </div>
+
+  <div class="actions">
+    <a routerLink="/admin/manage-leaves">Manage Leaves</a>
+    <a routerLink="/admin/employees">Manage Employees</a>
+  </div>
+</div>

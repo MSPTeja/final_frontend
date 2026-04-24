@@ -1,0 +1,29 @@
+<tbody>
+  <tr *ngFor="let leave of leaveRequests">
+    <td>{{ leave.employeeName }}</td>
+    <td>{{ leave.leaveType }}</td>
+    <td>
+      <span class="status"
+        [ngClass]="{
+          'pending': leave.status === 'PENDING',
+          'approved': leave.status === 'APPROVED',
+          'rejected': leave.status === 'REJECTED'
+        }">
+        {{ leave.status }}
+      </span>
+    </td>
+    <td>
+      <button class="approve-btn"
+              (click)="approve(leave)"
+              [disabled]="leave.status !== 'PENDING'">
+        Approve
+      </button>
+
+      <button class="reject-btn"
+              (click)="reject(leave)"
+              [disabled]="leave.status !== 'PENDING'">
+        Reject
+      </button>
+    </td>
+  </tr>
+</tbody>

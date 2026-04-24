@@ -1,0 +1,35 @@
+<div class="layout">
+  <aside class="sidebar">
+    <h2 class="logo">HRMS</h2>
+
+    <a routerLink="/admin/dashboard"
+       routerLinkActive="active"
+       [routerLinkActiveOptions]="{ exact: true }">
+      Dashboard
+    </a>
+
+    <a routerLink="/admin/manage-leaves" routerLinkActive="active">
+      Manage Leaves
+    </a>
+
+    <a routerLink="/admin/employees" routerLinkActive="active">
+      Employees
+    </a>
+
+    <a routerLink="/admin/attendance" routerLinkActive="active">
+      Attendance
+    </a>
+
+    <a routerLink="/admin/payroll" routerLinkActive="active">
+      Payroll
+    </a>
+
+    <a href="javascript:void(0)" (click)="logout()">
+      Logout
+    </a>
+  </aside>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

@@ -1,0 +1,59 @@
+<div class="profile-page">
+  <div class="page-header">
+    <h2>My Profile</h2>
+    <p>Employee information and work details</p>
+  </div>
+
+  <div class="profile-grid">
+    <div class="profile-card main-card">
+      <div class="avatar-section">
+        <div class="avatar">
+          {{ employee.username?.charAt(0) || 'U' }}
+        </div>
+        <div>
+          <h3>{{ employee.username }}</h3>
+          <p>{{ employee.role }}</p>
+          <span class="badge">HRMS User</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <h3>Basic Details</h3>
+
+      <div class="detail-row">
+        <span>User ID</span>
+        <strong>{{ employee.id }}</strong>
+      </div>
+
+      <div class="detail-row">
+        <span>Email</span>
+        <strong>{{ employee.email }}</strong>
+      </div>
+
+      <div class="detail-row">
+        <span>Role</span>
+        <strong>{{ employee.role }}</strong>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <h3>Work Information</h3>
+
+      <div class="detail-row">
+        <span>Department</span>
+        <strong>Engineering</strong>
+      </div>
+
+      <div class="detail-row">
+        <span>System</span>
+        <strong>HRMS</strong>
+      </div>
+
+      <div class="detail-row">
+        <span>Status</span>
+        <strong>Active</strong>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,112 @@
+/* .manage-page {
+  padding: 30px;
+  font-family: Arial;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.approve {
+  background: green;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+}
+
+.reject {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+} */
+
+.page {
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.leave-table th {
+  background: #0ea5e9;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.leave-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.pending {
+  background: orange;
+  color: white;
+}
+
+.approve-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.reject-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+/* Pending = ORANGE */
+.pending {
+  background-color: #f59e0b;
+  color: white;
+}
+
+/* Approved = GREEN */
+.approved {
+  background-color: #22c55e;
+  color: white;
+}
+
+/* Rejected = RED */
+.rejected {
+  background-color: #ef4444;
+  color: white;
+}

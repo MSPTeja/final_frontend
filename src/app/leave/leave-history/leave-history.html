@@ -1,0 +1,61 @@
+<!-- <div class="leave-history-page">
+  <div class="page-header">
+    <h2>Leave History</h2>
+    <p>Track all submitted leave requests</p>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Leave Type</th>
+          <th>From Date</th>
+          <th>To Date</th>
+          <th>Days</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let leave of leaveRequests">
+          <td>{{ leave.leaveType }}</td>
+          <td>{{ leave.startDate }}</td>
+          <td>{{ leave.endDate }}</td>
+          <td>{{ getDayCount(leave.startDate, leave.endDate) }}</td>
+          <td>
+            <span class="status-badge" [ngClass]="getStatusClass(leave.status)">
+              {{ leave.status }}
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div> -->
+
+<div class="page">
+  <h2>Leave History</h2>
+  <p>Track all submitted leave requests</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Leave Type</th>
+        <th>From Date</th>
+        <th>To Date</th>
+        <th>Reason</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let leave of leaveRequests">
+        <td>{{ leave.leaveType }}</td>
+        <td>{{ leave.startDate }}</td>
+        <td>{{ leave.endDate }}</td>
+        <td>{{ leave.reason }}</td>
+        <td>{{ leave.status }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

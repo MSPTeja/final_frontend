@@ -1,0 +1,20 @@
+<div class="layout">
+  <div class="sidebar">
+    <h2 class="logo">HRMS</h2>
+    <a routerLink="/dashboard" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Dashboard</a>
+    <a routerLink="/dashboard/profile" routerLinkActive="active">Profile</a>
+    <a routerLink="/dashboard/apply-leave" routerLinkActive="active">Apply Leave</a>
+    <a routerLink="/dashboard/leave-history" routerLinkActive="active">Leave History</a>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="title">Human Resource Management System</div>
+      <button class="logout-btn" (click)="logout()">⏻</button>
+    </div>
+
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
